@@ -1,0 +1,5 @@
+build/
+cmake-build-*/
+
+# Real puzzle inputs (AoC asks that they not be published); the -test examples are committed.
+data/[0-9][0-9].txt

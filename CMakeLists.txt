@@ -1,7 +1,12 @@
 cmake_minimum_required(VERSION 4.5)
 project(aoc26 C)
 
-set(CMAKE_C_STANDARD 11)
+SET(SRC_FILES
+        src/01.c
+        src/main.c)
 
-add_executable(aoc26
-        main.c)
+include_directories(src)
+
+add_executable(aoc26 ${SRC_FILES})
+target_compile_options(aoc26 PRIVATE -std=c2y -Wall -Wextra)
+target_link_libraries(aoc26 m)
