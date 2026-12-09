@@ -6,7 +6,7 @@ static constexpr unsigned char raw[] = {
     0
 };
 
-static int count[1000];
+static int count[2000];
 
 
 static void parse() {
