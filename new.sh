@@ -16,6 +16,13 @@ static constexpr unsigned char raw[] = {
     0
 };
 
+static void parse() {
+    static bool done = false;
+    if (done) return;
+    done = true;
+    const unsigned char *p = raw;
+}
+
 int64_t ch${nn}01() {
     char *p = (char *) raw;
     (void) p;

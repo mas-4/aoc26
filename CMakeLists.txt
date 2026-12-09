@@ -4,6 +4,7 @@ project(aoc26 C)
 SET(SRC_FILES
         src/01.c
         src/02.c
+        src/03.c
         src/main.c)
 
 include_directories(src)
