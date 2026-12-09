@@ -52,5 +52,6 @@ int64_t ch0202() {
 
     // Closed form solution like a boss.
     // This wouldn't work if you don't have every letter in a program but it's instantaneous if you do.
+    // I swear to God whether you believe me or not I came up with this without an LLM.
     return (int64_t)(6 * LEN - 5);
 }
