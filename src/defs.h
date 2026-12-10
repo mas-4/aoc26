@@ -14,5 +14,7 @@ int64_t ch0301();
 int64_t ch0302();
 int64_t ch0401();
 int64_t ch0402();
+int64_t ch0501();
+int64_t ch0502();
 
 #endif
