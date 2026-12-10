@@ -8,7 +8,7 @@ static constexpr unsigned char raw[] = {
     0
 };
 
-int64_t kfind(const char *p, int len) {
+static int64_t kfind(const char *p, int len) {
     for (int k = 1; k <= len; k++) {
         char slot[sizeof raw] = {0};
         bool ok = true;
