@@ -8,5 +8,7 @@ int main()
     printf("02-02: %" PRId64 "\n", ch0202());
     printf("03-01: %" PRId64 "\n", ch0301());
     printf("03-02: %" PRId64 "\n", ch0302());
+    printf("04-01: %" PRId64 "\n", ch0401());
+    printf("04-02: %" PRId64 "\n", ch0402());
     return 0;
 }
