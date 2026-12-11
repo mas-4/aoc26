@@ -8,7 +8,6 @@ static constexpr unsigned char raw[] = {
     0
 };
 
-
 typedef enum Instruction {
     INS,
     MULT,

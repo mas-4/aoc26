@@ -24,8 +24,7 @@ static void parse() {
 }
 
 int64_t ch${nn}01() {
-    char *p = (char *) raw;
-    (void) p;
+    parse();
     return 0;
 }
 

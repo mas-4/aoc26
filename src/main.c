@@ -12,5 +12,7 @@ int main()
     printf("04-02: %" PRId64 "\n", ch0402());
     printf("05-01: %" PRId64 "\n", ch0501());
     printf("05-02: %" PRId64 "\n", ch0502());
+    printf("06-01: %" PRId64 "\n", ch0601());
+    printf("06-02: %" PRId64 "\n", ch0602());
     return 0;
 }
